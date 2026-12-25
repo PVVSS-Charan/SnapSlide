@@ -1,5 +1,5 @@
 # SnapSlide
-A tool useful for presentations
+A tool useful for presentations. Created with help of Gemini
 @'
 # GestureDeck
 
